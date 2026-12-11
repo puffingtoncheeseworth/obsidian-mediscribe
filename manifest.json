@@ -1,0 +1,9 @@
+{
+  "id": "obsidian-mediscribe",
+  "name": "MediScribe Smart Editor",
+  "version": "1.4.0",
+  "minAppVersion": "0.15.0",
+  "description": "EHR style Dot Phrases, F2 Wildcard navigation, and Smart Note/Image insertion.",
+  "author": "AWR",
+  "isDesktopOnly": false
+}

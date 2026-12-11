@@ -1,0 +1,12 @@
+{
+  "phrases": [
+    {
+      "id": "1770239571958",
+      "trigger": "test",
+      "expansion": "This is a test.",
+      "category": "Custom"
+    }
+  ],
+  "includeNotes": true,
+  "notesFolder": "Quick References (.phrases)"
+}
